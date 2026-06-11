@@ -6,6 +6,15 @@ or delegates execution to the click CLI utility if arguments are provided.
 
 import os
 import sys
+
+# DEBUG: Print environment variables at startup to diagnose configuration errors
+print("--- HF SPACES DEBUG START ---", flush=True)
+print(f"DEBUG: All Env Keys: {list(os.environ.keys())}", flush=True)
+print(f"DEBUG: SUPABASE_URL is set: {'SUPABASE_URL' in os.environ}", flush=True)
+if "SUPABASE_URL" in os.environ:
+    print(f"DEBUG: SUPABASE_URL starts with: {os.environ['SUPABASE_URL'][:15]}...", flush=True)
+print("--- HF SPACES DEBUG END ---", flush=True)
+
 import logging
 import threading
 from logging.handlers import RotatingFileHandler

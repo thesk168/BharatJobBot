@@ -18,10 +18,13 @@ RUN playwright install-deps chromium
 
 # Create a non-root user (UID 1000) for Hugging Face Spaces
 RUN useradd -m -u 1000 user
+
+# Pre-create the directory and ensure it belongs to the non-root user
+RUN mkdir -p /home/user/app && chown -R user:user /home/user/app
 WORKDIR /home/user/app
 
 # Copy application files and ensure they are owned by the non-root user
-COPY --chown=user . .
+COPY --chown=user:user . .
 
 # Set env paths for the non-root user
 ENV HOME=/home/user \
