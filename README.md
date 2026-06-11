@@ -1,4 +1,15 @@
+---
+title: BharatJobBot
+emoji: 💼
+colorFrom: indigo
+colorTo: blue
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # BharatJobBot
+
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -17,7 +28,7 @@ BharatJobBot is an enterprise-grade, fully automated government job alert aggreg
 
 ## 2. Live Demo
 
-Try the bot: [@BharatJobBot](https://t.me/BharatJobBot) on Telegram *(placeholder link)*
+Try the bot: [@BharatJobBot_bot](https://t.me/BharatJobBot_bot) on Telegram
 
 ---
 
