@@ -1,0 +1,281 @@
+2026-06-11 02:22:07 | INFO     | bharatjob.main | Initializing BharatJobBot service...
+2026-06-11 02:22:07 | INFO     | bharatjob.main | Starting background scheduler...
+2026-06-11 02:22:07 | INFO     | core.scheduler | Initializing APScheduler triggers...
+2026-06-11 02:23:31 | INFO     | bharatjob.main | Initializing BharatJobBot service...
+2026-06-11 02:23:31 | INFO     | bharatjob.main | Building Telegram bot application...
+2026-06-11 02:24:20 | INFO     | bharatjob.main | Initializing BharatJobBot service...
+2026-06-11 02:24:20 | INFO     | bharatjob.main | Building Telegram bot application...
+2026-06-11 02:24:20 | INFO     | bharatjob.main | Launching Telegram bot polling loop. Service is now fully operational.
+2026-06-11 02:24:25 | INFO     | bharatjob.main | Starting background scheduler in the running event loop...
+2026-06-11 02:24:25 | INFO     | core.scheduler | Initializing APScheduler triggers...
+2026-06-11 02:24:25 | INFO     | core.scheduler | APScheduler started successfully.
+2026-06-11 02:26:09 | INFO     | bot.telegram_bot | User 1908501700 initiated subscribe wizard.
+2026-06-11 02:26:51 | INFO     | core.database | Upserted user: 1908501700 (active: True)
+2026-06-11 02:32:16 | INFO     | bharatjob.main | Initializing BharatJobBot service...
+2026-06-11 02:32:16 | INFO     | bharatjob.main | Building Telegram bot application...
+2026-06-11 02:32:16 | INFO     | bharatjob.main | Launching Telegram bot polling loop. Service is now fully operational.
+2026-06-11 02:32:17 | INFO     | bharatjob.main | Starting background scheduler in the running event loop...
+2026-06-11 02:32:17 | INFO     | core.scheduler | Initializing APScheduler triggers...
+2026-06-11 02:32:17 | INFO     | core.scheduler | APScheduler started successfully.
+2026-06-11 02:32:17 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:22 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:23 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:27 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:29 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:35 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:37 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:41 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:44 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:50 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:32:55 | ERROR    | telegram.ext.Application | No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 672, in get_updates
+    updates = await super().get_updates(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 4865, in get_updates
+    await self._post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 704, in _post
+    return await self._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\_bot.py", line 733, in _do_post
+    result = await request.post(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "D:\poftfolio projects\BharatJobBot\venv\lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-11 02:33:51 | INFO     | bharatjob.main | Shutting down background scheduler...
+2026-06-11 02:33:51 | INFO     | core.scheduler | APScheduler shut down.
+2026-06-11 02:33:51 | INFO     | bharatjob.main | BharatJobBot service stopped.
+2026-06-11 02:33:55 | INFO     | bharatjob.main | Initializing BharatJobBot service...
+2026-06-11 02:33:55 | INFO     | bharatjob.main | Building Telegram bot application...
+2026-06-11 02:33:55 | INFO     | bharatjob.main | Launching Telegram bot polling loop. Service is now fully operational.
+2026-06-11 02:33:55 | INFO     | bharatjob.main | Starting background scheduler in the running event loop...
+2026-06-11 02:33:55 | INFO     | core.scheduler | Initializing APScheduler triggers...
+2026-06-11 02:33:55 | INFO     | core.scheduler | APScheduler started successfully.
