@@ -7,13 +7,44 @@ or delegates execution to the click CLI utility if arguments are provided.
 import os
 import sys
 import logging
+import threading
 from logging.handlers import RotatingFileHandler
+from http.server import HTTPServer, BaseHTTPRequestHandler
 
 from config.settings import settings
 from core.database import SupabaseDB
 from core.scheduler import JobScheduler
 from bot.telegram_bot import build_telegram_bot
 from cli.main import cli
+
+class HealthCheckHandler(BaseHTTPRequestHandler):
+    """
+    A minimal HTTP request handler that returns 200 OK for any GET request.
+    Used for platform health checks (Render / Hugging Face Spaces).
+    """
+    def do_GET(self):
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json")
+        self.end_headers()
+        self.wfile.write(b'{"status": "healthy"}')
+
+    def log_message(self, format, *args):
+        # Silence access logs to keep logs clean
+        pass
+
+def start_health_server():
+    """
+    Starts a basic HTTP server on the port specified by the PORT environment variable
+    (defaulting to 7860 for Hugging Face Spaces).
+    """
+    logger = logging.getLogger("bharatjob.main")
+    port = int(os.environ.get("PORT", "7860"))
+    try:
+        server = HTTPServer(("0.0.0.0", port), HealthCheckHandler)
+        logger.info(f"Health check server listening on 0.0.0.0:{port}")
+        server.serve_forever()
+    except Exception as e:
+        logger.error(f"Failed to start health check server: {e}")
 
 def configure_logging():
     """
@@ -88,6 +119,9 @@ def run_service():
     except ValueError as e:
         logger.critical(f"Configuration validation failed: {e}")
         sys.exit(1)
+
+    # Start health check server for web deployment (Render/HuggingFace)
+    threading.Thread(target=start_health_server, daemon=True).start()
 
     # Build and start Telegram Bot
     logger.info("Building Telegram bot application...")
